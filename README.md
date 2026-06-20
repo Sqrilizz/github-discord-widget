@@ -19,7 +19,7 @@ A Discord bot that creates dynamic profile widgets using Discord's Widgets v2 (S
 ### 1. Clone and install
 
 ```bash
-git clone <your-repo>
+git clone https://github.com/Sqrilizz/github-discord-widget
 cd widget-bot
 python -m venv venv
 source venv/bin/activate
